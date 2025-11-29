@@ -1,0 +1,10 @@
+{
+  "name": "youthroad-chat-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node api/chat.js",
+    "start": "node api/chat.js"
+  },
+  "dependencies": {}
+}
